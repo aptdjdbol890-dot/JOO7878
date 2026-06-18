@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Youssef Hamdy | جو للبرمجة</title>
+<style>
+  :root {
+    --bg: #000;
+    --blue-glow: #00aaff;
+    --text: #ffffff;
+  }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Segoe UI', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    overflow-x: hidden;
+  }
+
+  /* Hero ضخم يملى الشاشة */
+  .hero {
+    height: 100vh; /* 100% من الشاشة */
+    width: 100vw;  /* 100% من العرض */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: radial-gradient(circle at 50% 30%, rgba(0,170,255,0.25) 0%, #000 70%);
+  }
+  .profile-img {
+    width: 280px; /* كبرتها جامد */
+    height: 280px;
+    border-radius: 50%;
+    border: 5px solid var(--blue-glow);
+    box-shadow: 0 0 80px var(--blue-glow), 0 0 120px rgba(0,170,255,0.5);
+    object-fit: cover;
+    margin-bottom: 40px;
+    animation: pulse 3s infinite ease-in-out;
+  }
+  @keyframes pulse {
+    0%, 100% { transform: scale(1); box-shadow: 0 0 80px var(--blue-glow); }
+    50% { transform: scale(1.05); box-shadow: 0 0 120px var(--blue-glow); }
+  }
+  .hero h1 { font-size: clamp(4rem, 12vw, 8rem); margin: 0; letter-spacing: -3px; font-weight: 800; }
+  .hero h2 { font-size: clamp(1.5rem, 4vw, 2.5rem); color: var(--blue-glow); font-weight: 300; margin-bottom: 50px; }
+  
+  .socials { display: flex; gap: 35px; }
+  .socials a {
+    width: 80px; /* ايقونات اكبر */
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 3px solid var(--blue-glow);
+    border-radius: 50%;
+    transition: 0.3s;
+    background: rgba(0,170,255,0.05);
+  }
+  .socials a:hover {
+    background: var(--blue-glow);
+    box-shadow: 0 0 40px var(--blue-glow);
+    transform: translateY(-10px) scale(1.1);
+  }
+  .socials svg { width: 40px; height: 40px; fill: var(--text); }
+  .socials a:hover svg { fill: #000; }
+
+  /* السكشن اللي بعده يملى الشاشة برضه */
+  .section {
+    min-height: 100vh; /* اقل حاجة شاشة كاملة */
+    padding: 120px 5vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border-top: 1px solid rgba(0,170,255,0.1);
+  }
+  .section h2 { font-size: clamp(3rem, 8vw, 5rem); color: var(--blue-glow); margin-bottom: 60px; }
+  .skills { display: flex; justify-content: center; gap: 25px; flex-wrap: wrap; }
+  .skill-tag {
+    background: #111;
+    border: 2px solid var(--blue-glow);
+    padding: 20px 40px;
+    border-radius: 20px;
+    font-size: clamp(1.2rem, 3vw, 1.8rem);
+    transition: 0.3s;
+  }
+  .skill-tag:hover { background: var(--blue-glow); color: #000; transform: scale(1.1); }
+
+  .portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); /* كروت اكبر */
+    gap: 40px;
+    width: 100%;
+    max-width: 1600px;
+  }
+  .portfolio-item {
+    background: #111;
+    border-radius: 30px;
+    border: 2px solid rgba(0, 170, 255, 0.3);
+    overflow: hidden;
+    transition: 0.4s;
+  }
+  .portfolio-item:hover {
+    transform: scale(1.05) translateY(-15px);
+    box-shadow: 0 0 50px rgba(0,170,255,0.6);
+    border-color: var(--blue-glow);
+  }
+  .portfolio-item img { width: 100%; display: block; }
+  .portfolio-item p { padding: 25px; font-size: clamp(1.3rem, 3vw, 1.8rem); font-weight: bold; }
+</style>
+</head>
+<body>
+<img src="" alt="">
+
+  <section class="hero">
+    <img src="https://img.imgdd.com/ba505b60-4365-4795-8582-f83b6acd0a29.jpg" alt="Youssef Hamdy" class="profile-img">
+    <h1>YOUSSEF HAMDY</h1>
+    <h2>Web & App Developer | جو للبرمجة</h2>
+    <div class="socials">
+      <a href="https://wa.me/201061704755" target="_blank"><svg viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654z"/></svg></a>
+      <a href="https://www.facebook.com/share/18Jpe4CfGE/" target="_blank"><svg viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+      <a href="https://www.instagram.com/yossef_hamde_12?igsh=bWNoN3NuMmxtZjdz" target="_blank"><svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07z"/></svg></a>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>المهارات</h2>
+    <div class="skills">
+      <span class="skill-tag">HTML</span>
+      <span class="skill-tag">CSS</span>
+      <span class="skill-tag">Node.js</span>
+      <span class="skill-tag">GIT</span>
+      <span class="skill-tag">Frontend</span>
+      <span class="skill-tag">Backend</span>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>أعمالي</h2>
+    <div class="portfolio-grid">
+      <!-- مربع 1: الاذكار واضح -->
+<<div class="portfolio-grid">
+      
+      <div class="portfolio-item">
+        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=800&auto=format&fit=crop" alt="Landing Page">
+        <div class="content">
+          <h3>تصميم مواقع Landing Page</h3>
+          <p>بعملك موقع صفحة واحدة سريع وبشكل نيون يبيع المنتج بتاعك ويخلي العميل يتواصل معاك فورا.</p>
+          <div class="tech-tags">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="portfolio-item">
+        <img src="https://images.unsplash.com/photo-1557821552-17105176677c?q=80&w=800&auto=format&fit=crop" alt="E-commerce">
+        <div class="content">
+          <h3>متجر الكتروني متكامل</h3>
+          <p>متجر Shopify او WooCommerce كامل. دفع اونلاين، شحن، لوحة تحكم. ابدأ بيع من تاني يوم.</p>
+          <div class="tech-tags">
+            <span>Shopify</span>
+            <span>WooCommerce</span>
+            <span>WordPress</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="portfolio-item">
+        <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?q=80&w=800&auto=format&fit=crop" alt="Bot">
+        <div class="content">
+          <h3>بوت واتساب و تلجرام</h3>
+          <p>بوت يرد على العملاء اوتوماتيك 24 ساعة، ياخد اوردرات، ويبعت عروض. وفر وقتك وفلوسك.</p>
+          <div class="tech-tags">
+            <span>Node.js</span>
+            <span>Python</span>
+            <span>API</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
+
+
+
